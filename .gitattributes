@@ -1,2 +1,2 @@
-*.vs linguist-language=V#
+*.vsharp linguist-language=V#
 *.vlib linguist-language=V#
