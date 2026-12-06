@@ -1,4 +1,18 @@
-# template-model-for-languages
-The right template for creating languages! 
+# V# (V-Sharp)
 
-To create languages, please create the file example/hello.`nameForExtensionThisLanguage`, as you can place example files there for use. 
+V# is a multipurpose programming language designed for versatile software development.
+
+## Information
+
+- **Language:** V#
+- **Full name:** V-Sharp
+- **Extension:** `.vsharp`
+- **Category:** Multipurpose
+
+## Repository
+
+This repository contains the V# programming language project.
+
+## Examples
+
+Example source files are located in the `example/` directory.
