@@ -1,14 +1,14 @@
 BASE_DOCUMENTATION {
  $Project {
-     nameCreator: 
-     nameLanguage:
-     E-mail:
-     gitRepos:
+     nameCreator: Curaçao Abecáz
+     nameLanguage: V#
+     E-mail: curacaoabecaz433@gmail.com
+     gitRepos: tarzarov588/vsharp-language
      }
      $Language {
-        versionLanguage:
-        versionStatus:
-        extensionLanguage:
-        packageLanguage:
+        versionLanguage: 2.1.10
+        versionStatus: release, Development
+        extensionLanguage: .vs
+        packageLanguage: vsharp.plugin.ide.complier
         }
      }  
