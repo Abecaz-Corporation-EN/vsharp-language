@@ -6,7 +6,7 @@ V# is a multipurpose programming language designed for versatile software develo
 
 - **Language:** V#
 - **Full name:** V-Sharp
-- **Extension:** `.vsharp`
+- **Extension:** `.vs`
 - **Category:** Multipurpose
 
 ## Repository
