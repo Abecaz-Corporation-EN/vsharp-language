@@ -1,0 +1,4 @@
+@library <output.vlib>
+@library <output-conf.vlib>
+
+output("Ele disse: "Olá!" ")
