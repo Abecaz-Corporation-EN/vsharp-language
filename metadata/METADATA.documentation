@@ -8,7 +8,7 @@ BASE_DOCUMENTATION {
      $Language {
         versionLanguage: 2.1.10
         versionStatus: release, Development
-        extensionLanguage: .vs
+        extensionLanguage: .vsharp
         packageLanguage: vsharp.plugin.ide.complier
         }
      }  
