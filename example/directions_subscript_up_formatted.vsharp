@@ -3,5 +3,4 @@
 
 output("x2") {
     typeFormatted(superscript)
-  directionOutput(up)
 }
