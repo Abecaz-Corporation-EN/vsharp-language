@@ -1,0 +1,6 @@
+@library <output.vlib>
+@library <output-conf.vlib>
+
+output("Hello, World!") {
+  typeFormatted(monospace)
+}
