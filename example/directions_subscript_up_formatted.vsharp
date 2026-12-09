@@ -1,0 +1,7 @@
+@library <output.vlib>
+@library <output-conf.vlib>
+
+output("x2") {
+    typeFormatted(superscript)
+  directionOutput(up)
+}
