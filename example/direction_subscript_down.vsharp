@@ -1,0 +1,6 @@
+@library <output.vlib>
+@library <output-conf.vlib>
+
+output("H2O") {
+  typeFormatted(subscript)
+}
